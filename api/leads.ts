@@ -1,5 +1,5 @@
 /** GET /api/leads?key=…: últimos 100 leads, solo con la clave LEADS_ADMIN_KEY. */
-import { json, leadsConfigured, redis } from "./_shared";
+import { json, leadsConfigured, redis } from "./_shared.js";
 
 export async function GET(req: Request): Promise<Response> {
   const key = new URL(req.url).searchParams.get("key");

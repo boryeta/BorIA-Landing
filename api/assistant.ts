@@ -4,7 +4,7 @@
  * Sin clave responde 503 y el front usa su guion local.
  */
 import Anthropic from "@anthropic-ai/sdk";
-import { allow, clientIp, json, sameOrigin } from "./_shared";
+import { allow, clientIp, json, sameOrigin } from "./_shared.js";
 
 const SYSTEM = `Eres el asistente de BorIA, la marca de Borja (Alicante): diseña webs y monta soluciones con IA para negocios locales. Hablas con el dueño de un negocio que visita la web. Español de España, cercano, de tú, sin emojis, máximo 90 palabras por respuesta, texto plano sin markdown.
 

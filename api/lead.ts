@@ -1,5 +1,5 @@
 /** POST /api/lead: guarda la petición de demo (nombre, negocio, teléfono) en Upstash Redis. */
-import { allow, clientIp, json, leadsConfigured, redis, sameOrigin } from "./_shared";
+import { allow, clientIp, json, leadsConfigured, redis, sameOrigin } from "./_shared.js";
 
 export async function POST(req: Request): Promise<Response> {
   if (!leadsConfigured()) return json({ error: "not_configured" }, 503);
