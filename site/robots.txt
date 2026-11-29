@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://boria-landing.boryeta.workers.dev/sitemap.xml
